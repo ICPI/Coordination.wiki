@@ -15,7 +15,7 @@
 ## Analytic Cluster Links 
 * [Prevention](https://github.com/ICPI/Prevention-Cluster/wiki)
 * [Diagnosis](https://github.com/ICPI/HIV-TB-Diagnosis-Cluster/wiki)
-* [Treatment](https://github.com/ICPI/Treatment/wiki)
+* [Treatment](https://github.com/ICPI/Treatment-Cluster/wiki)
 * Data Streams and Methods
 ### Data Streams and MethodsCluster Links
 * [GIS](https://github.com/ICPI/GIS/wiki)
