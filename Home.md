@@ -1,8 +1,8 @@
 # ICPI Coordination Office Page
-- Strategic Overview
+- [Strategic Plan](https://github.com/ICPI/Coordination/issues/29)
 - Who we Are
 - What we Do
-- How we work
+- [How we Work](https://github.com/ICPI/Coordination/issues/30) 
 
 # Clusters and Teams
 
