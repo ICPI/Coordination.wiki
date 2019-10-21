@@ -40,9 +40,10 @@ Check in every so often to see if there are new channels you should join. This i
 - #onboarding-training
 - #style guide
 - #wedding 
-### archive channels no longer in use!
 
-#### Private Channels
+#### archive channels no longer in use!
+
+### Private Channels
 Several teams use private channels to communicate internally
 Once private, a channel cannot be made public - use private channels sparingly as a group conversation could be sufficient depending on the number of members and the frequency of the conversations
 
@@ -64,3 +65,14 @@ Zoom
 - You can set ping notifications for direct messages, mentions, or all messages for certain channels
 - You can subscribe to have certain words highlighted - i.e. send me a Slack notification whenever someone says "MSD" or "Pano"
 - You can configure different notification settings for your laptop vs your phone
+
+## Managing Members
+#### Inviting members
+All slack members have the ability to invite members.  All you have to do is send a generic link that new users click on. You then get a notification that they joined.  Details of this are in the onboarding checklist.  https://github.com/ICPI/Coordination/issues/53
+
+
+#### Removing Members
+Managing members. Go to Slack  “administration” and quarterly  remove users that you do not know, or who have been “inactive” for a long period of time. 
+
+When staff depart ICPI, remove them from Slack as part of their offboarding checklist. 
+https://github.com/ICPI/Coordination/issues/54 
